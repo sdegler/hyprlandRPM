@@ -1,8 +1,8 @@
 %global sdbus_version 2.1.0
 
 Name:           hyprlock
-Version:        0.9.7
-Release:        %autorelease -b3
+Version:        0.9.8
+Release:        %autorelease -b1
 Summary:        Hyprland's GPU-accelerated screen locking utility
 License:        BSD-3-Clause
 URL:            https://github.com/hyprwm/hyprlock
