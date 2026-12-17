@@ -1,5 +1,5 @@
 %global forgeurl https://github.com/kovidgoyal/kitty
-%global commit0 b2cb871254fbdac19a085188813c8dfb258b95cd
+%global commit0 1dadc7931b7ccfa1b05d2fbe044e1c094e766862
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 #global bumpver 1
 
@@ -15,7 +15,7 @@
 %global goipath kitty
 
 Name:           kitty
-Version:        0.49.2%{?bumpver:^%{bumpver}.git%{shortcommit0}}
+Version:        0.51.1%{?bumpver:^%{bumpver}.git%{shortcommit0}}
 Release:        %autorelease
 Summary:        Cross-platform, fast, feature full, GPU based terminal emulator
 
@@ -385,7 +385,7 @@ desktop-file-validate %{buildroot}/%{_datadir}/applications/*.desktop
 
 %files doc
 %license LICENSE
-%doc CONTRIBUTING.md CHANGELOG.rst INSTALL.md
+%doc CONTRIBUTING.md SECURITY.md INSTALL.md
 %{_docdir}/%{name}/html
 %dir %{_docdir}/%{name}
 
