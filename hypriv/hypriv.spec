@@ -1,6 +1,6 @@
 Name:           hypriv
 Version:        0.1.0
-Release:        %autorelease -b1
+Release:        %autorelease -b2
 Summary:        Hyprland's native screen shot utility
 License:        BSD-3-Clause
 URL:            https://github.com/hyprwm/%{name}
