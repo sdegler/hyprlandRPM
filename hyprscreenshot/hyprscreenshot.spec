@@ -1,6 +1,6 @@
 Name:           hyprscreenshot
-Version:        0.1.0
-Release:        %autorelease -b2
+Version:        0.1.1
+Release:        %autorelease -b1
 Summary:        Hyprland's native screen shot utility
 License:        BSD-3-Clause
 URL:            https://github.com/hyprwm/%{name}
